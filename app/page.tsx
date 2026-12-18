@@ -18,7 +18,6 @@ export default function Home(){
       <a className="secondary-button" href={profile.github} target="_blank" rel="noreferrer"><Github size={18}/>GitHub</a>
      </div>
      <div className="hero-links">
-      <span>{profile.phone}</span>
       <a href={profile.linkedin} target="_blank" rel="noreferrer"><Linkedin size={18}/>LinkedIn</a>
       <a href={profile.github} target="_blank" rel="noreferrer"><Github size={18}/>GitHub</a>
      </div>
@@ -97,7 +96,7 @@ CGPA: 8.17/10
   </div></section>
 
   <section id="contact" className="section contact-section"><div className="container two-column">
-   <Reveal><div><span className="eyebrow">CONTACT</span><h2>Varshini S</h2><p className="contact-intro">{profile.phone}</p></div></Reveal>
+   <Reveal><div><span className="eyebrow">CONTACT</span><h2>Varshini S</h2></div></Reveal>
    <Reveal delay={.1}><div className="contact-form">
     <p className="eyebrow">PROFESSIONAL PROFILES</p>
     <h3>Connect with me</h3>
