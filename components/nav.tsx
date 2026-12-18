@@ -2,7 +2,7 @@
 import {Menu,X} from "lucide-react";
 import {useState} from "react";
 import {ThemeToggle} from "./theme-toggle";
-const links=["about","projects","skills","experience","github","contact"];
+const links=["about","education","projects","skills","experience","certifications","github"];
 export function Nav(){
  const [open,setOpen]=useState(false);
  return <header className="nav-shell"><nav className="nav container">
