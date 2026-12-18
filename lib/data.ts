@@ -1,6 +1,5 @@
 export const profile = {
   name: "Varshini S",
-  phone: "+91 9677360960",
   emailLabel: "Email",
   role: "AI and Machine Learning Enthusiast",
   objective: "AI and Machine Learning enthusiast with strong programming skills and hands-on experience in NLP, cybersecurity, and multi-agent systems. Proven success in developing projects such as JobGuard Pro, Multi-Agent Research Assistant, and AI Dev Mentor. Seeking opportunities to apply technical expertise and innovative thinking to impactful research and industry solutions.",
