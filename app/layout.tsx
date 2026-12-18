@@ -3,14 +3,14 @@ import "./globals.css";
 import {ThemeProvider} from "@/components/theme-provider";
 export const metadata:Metadata={
  title:"Varshini S | AI & Machine Learning",
- description:"Portfolio of Varshini S — Computer Science Engineering student specialising in Artificial Intelligence and Machine Learning, with resume-listed experience in NLP, cybersecurity and multi-agent systems.",
+ description:"Varshini S is an AI and machine learning enthusiast skilled in NLP, cybersecurity, Python, and multi-agent systems. Explore her projects and technical skills.",
  verification:{
   google:"uvtUhod6JE3OEvkH93sYn-reVVzC2znvbQxWDUh2-j8",
   other:{"msvalidate.01":"9825052690666D8CAA2872AC6DAB3ABF"}
  },
  openGraph:{
   title:"Varshini S | AI & Machine Learning Portfolio",
-  description:"Explore Varshini S's education, internships, projects, technical skills and certifications.",
+  description:"Explore Varshini S's AI projects, technical skills, education, internships, and certifications.",
   type:"website"
  }
 };
