@@ -1,43 +1,73 @@
 export const profile = {
   name: "Varshini S",
-  role: "AI/ML Engineer & Python Full-Stack Developer",
-  location: "Karur, Tamil Nadu, India",
-  education: "B.E. Computer Science and Engineering — Artificial Intelligence & Machine Learning",
-  college: "VSB Engineering College",
+  role: "AI and Machine Learning Enthusiast",
+  college: "VSB Engineering College, Karur",
+  education: "B.E. Computer Science and Engineering",
+  specialization: "Artificial Intelligence and Machine Learning",
+  cgpa: "8.17/10",
   graduation: "2027",
-  email: "varshini.asr@gmail.com",
   github: "https://github.com/Varshini1928",
-  linkedin: "https://www.linkedin.com/in/varshini-s-118682388",
-  resume: process.env.RESUME_URL ?? "https://drive.google.com/file/d/1KeosS9BI1wHN2adGJoKYSu0YWQOekUeS/view?usp=sharing",
+  linkedin: "https://linkedin.com/in/varshini-s-118682388/",
 };
 
 export const featuredProjects = [
-  { name:"NicheHub", repo:"nichehub", category:"Full Stack", description:"A Reddit-style Django community platform with memberships, moderation, nested discussions, voting, search and REST APIs.", stack:["Django","HTMX","Alpine.js","PostgreSQL","Redis"] },
-  { name:"JobGuard Pro", repo:"JobGuard_pro", category:"AI + Cybersecurity", description:"An AI-powered fake-job detection platform combining NLP, OCR and risk classification.", stack:["Python","NLP","OCR","Machine Learning","Streamlit"] },
-  { name:"Multi-Agent Research Assistant", repo:"multi-agent-research-assistant", category:"Agentic AI", description:"A coordinated multi-agent workflow for planning, collecting, synthesizing and structuring research.", stack:["Python","LLMs","Agents","Automation"] },
-  { name:"ThreatSense AI", repo:"ThreatSense-AI", category:"Cybersecurity", description:"An AI-assisted security platform for threat classification, suspicious-pattern detection and risk analysis.", stack:["Python","Machine Learning","Cybersecurity"] },
-  { name:"Agentic AI Loan Risk System", repo:"Agentic-AI-Video-Call-Based-Digital-Loan-Onboarding-Risk-Assessment-System", category:"FinTech AI", description:"An agentic workflow for digital loan onboarding, identity checks and automated risk assessment.", stack:["Agentic AI","Python","Risk Analytics"] },
-  { name:"Real-Time Risk Scoring", repo:"real-time-risk-scoring", category:"Data + ML", description:"A predictive dashboard that transforms incoming data into interpretable risk categories.", stack:["Python","Machine Learning","Streamlit"] }
+  {
+    name: "Multi-Agent Research Assistant",
+    repo: "multi-agent-research-assistant",
+    category: "Multi-Agent AI",
+    description: "Automated research workflows using multiple collaborating AI agents, with literature-review, summarisation and knowledge-extraction modules, intelligent query routing and context-aware communication.",
+    stack: ["LangGraph", "Vector Database", "Groq", "Streamlit"],
+  },
+  {
+    name: "AI Dev Mentor",
+    repo: null,
+    category: "AI-Powered Development",
+    description: "Built an AI-powered coding mentor supporting code generation, review and debugging, with automated code review, real-time debugging assistance and a gamified learning system.",
+    stack: ["Python", "Streamlit", "Large Language Models"],
+  },
+  {
+    name: "SecureAccess",
+    repo: null,
+    category: "Cybersecurity",
+    description: "Developed a Zero-Trust infrastructure-access solution using identity-aware, role-based access to a private SSH server, short-lived authenticated workflows and least-privilege principles.",
+    stack: ["HashiCorp Boundary", "Terraform", "Docker Compose", "PostgreSQL"],
+  },
+  {
+    name: "JobGuard Pro",
+    repo: null,
+    category: "NLP & Machine Learning",
+    description: "Designed an NLP pipeline for fraudulent job-posting detection using DistilBERT, CNN and RNN. Achieved 92% prediction accuracy using TF-IDF and ensemble machine-learning models, with a Flask application for real-time predictions.",
+    stack: ["DistilBERT", "CNN", "RNN", "TF-IDF", "Flask"],
+  },
 ];
 
 export const skills = [
-  { title:"AI & Machine Learning", items:["Python","TensorFlow","Keras","scikit-learn","NLP","OCR","Computer Vision","RAG","LLMs","Agentic AI"] },
-  { title:"Backend & Full Stack", items:["Django","Django REST Framework","FastAPI","Flask","React","Node.js","REST APIs","HTMX"] },
-  { title:"Data & Databases", items:["Pandas","NumPy","Matplotlib","PostgreSQL","MySQL","MongoDB","SQLite"] },
-  { title:"Cloud & DevOps", items:["Git","GitHub","Docker","Kubernetes","Jenkins","CI/CD","AWS","Vercel","Render"] }
+  { title: "Programming Languages", items: ["Python", "Java", "JavaScript"] },
+  { title: "Machine Learning", items: ["TensorFlow", "Scikit-learn", "CNN", "RNN", "DistilBERT"] },
+  { title: "Natural Language Processing", items: ["TF-IDF", "Text Classification", "NLP Pipelines", "Retrieval-Augmented Generation (RAG)"] },
+  { title: "Cybersecurity", items: ["Threat Detection", "Risk Scoring", "SOC Dashboards"] },
+  { title: "Tools & Platforms", items: ["Flask", "Streamlit", "GitHub", "VS Code", "Replit"] },
 ];
 
 export const experience = [
-  { role:"Python Full-Stack Virtual Intern", company:"Infosys", period:"2025–2026", summary:"Worked with Django, databases, frontend development and applied AI projects." },
-  { role:"Machine Learning Intern", company:"Kiwistron", period:"Dec 2024–Jan 2025", summary:"Built a car-price prediction system involving preprocessing, model comparison and deployment." }
+  {
+    role: "Cybersecurity Virtual Intern",
+    company: "Zscaler Virtual Internship",
+    period: "June 2026 – July 2026",
+    summary: "Developed SecureAccess, a Zero-Trust infrastructure-access solution using HashiCorp Boundary, Terraform, Docker Compose and PostgreSQL. Configured identity-aware, role-based access to a private SSH server without exposing it through a public management port. Provisioned 14 Boundary resources using Terraform and designed short-lived authenticated access workflows based on least-privilege principles.",
+  },
+  {
+    role: "Infosys Virtual Intern",
+    company: "Infosys Virtual Internship — JobGuard Pro",
+    period: "November 2025 – March 2026",
+    summary: "Designed an NLP pipeline for fraudulent job-posting detection using DistilBERT, CNN and RNN. Achieved 92% prediction accuracy using TF-IDF and ensemble machine-learning models. Developed a Flask-based web application to deliver real-time fraud predictions.",
+  },
 ];
 
 export const certifications = [
-  "NPTEL Elite — Introduction to Machine Learning",
-  "Python Full-Stack Development",
-  "Natural Language Processing",
-  "Docker & Kubernetes",
-  "CI/CD Pipelines",
-  "AWS ML fundamentals",
-  "Pega Certified Developer"
+  "SAP Certified: SAP Fiori Application Developer",
+  "NPTEL: Introduction to Machine Learning – Elite Certification",
+  "NASSCOM: Generative AI Fluency Certification",
+  "Cisco: Introduction to IoT and Digital Transformation",
+  "Infosys: Virtual Internship Program",
 ];
