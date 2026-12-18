@@ -1,5 +1,15 @@
 import type {Metadata} from "next";
 import "./globals.css";
 import {ThemeProvider} from "@/components/theme-provider";
-export const metadata:Metadata={title:"Varshini S | AI/ML Engineer & Full-Stack Developer",description:"Portfolio of Varshini S — AI/ML Engineer, Python Full-Stack Developer and Agentic AI enthusiast.",openGraph:{title:"Varshini S | Portfolio",description:"AI/ML, Agentic AI, Python full-stack development and research-oriented software projects.",type:"website"}};
-export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en" suppressHydrationWarning><body><ThemeProvider>{children}</ThemeProvider></body></html>}
+export const metadata:Metadata={
+ title:"Varshini S | AI & Machine Learning",
+ description:"Portfolio of Varshini S — Computer Science Engineering student specialising in Artificial Intelligence and Machine Learning, with resume-listed experience in NLP, cybersecurity and multi-agent systems.",
+ openGraph:{
+  title:"Varshini S | AI & Machine Learning Portfolio",
+  description:"Explore Varshini S's education, internships, projects, technical skills and certifications.",
+  type:"website"
+ }
+};
+export default function RootLayout({children}:{children:React.ReactNode}){
+ return <html lang="en" suppressHydrationWarning><body><ThemeProvider>{children}</ThemeProvider></body></html>;
+}
